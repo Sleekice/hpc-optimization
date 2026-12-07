@@ -1,0 +1,8 @@
+$ g++ -O3 -std=c++17 -Wall -Wextra -pedantic benchmark.cpp -o benchmark
+$ ./benchmark > results/trials.csv
+PASS: empty and small-container checks
+n=10000 | list=0.0115 ms | vector=0.0009 ms | speedup=12.2261x | checksum=4998645
+n=100000 | list=0.1150 ms | vector=0.0091 ms | speedup=12.6290x | checksum=50350950
+n=1000000 | list=1.2565 ms | vector=0.1224 ms | speedup=10.2681x | checksum=503962416
+n=4000000 | list=5.5037 ms | vector=0.5504 ms | speedup=9.9986x | checksum=2015889030
+PASS: all 72 timed scans matched expected sums

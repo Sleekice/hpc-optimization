@@ -1,0 +1,3 @@
+Linux x86_64
+g++ (Debian 14.2.0-19) 14.2.0
+CPU visible in /proc/cpuinfo: AMD EPYC 9V74 80-Core Processor (virtualized environment; topology not available)
